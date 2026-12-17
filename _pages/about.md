@@ -29,7 +29,7 @@ My research focuses on natural language processing and machine learning. My rese
 
 ## Publications
 
-A full list is also available on the [Publications](/publications/) page.
+A full list is also available on the [Publications]({{ '/publications/' | relative_url }}) page.
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025) — First author. Published on Arxiv. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. Has a GitHub code repository.
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025) — First author. Published on Arxiv. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Has a GitHub code repository: Vision4Chart.
