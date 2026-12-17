@@ -10,6 +10,7 @@ baseurl: "/LJT-Homepage"
 repository: "TalonTermiteProgress/LJT-Homepage"
 
 author:
+  avatar: "profile.png"
   name: "Junteng Liu"
   bio: "First-year Ph.D. candidate at the HKUST NLP Group"
   employer: "Hong Kong University of Science and Technology"
